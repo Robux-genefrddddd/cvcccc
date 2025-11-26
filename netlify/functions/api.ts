@@ -3,9 +3,5 @@ import { createServer } from "../../server";
 
 const app = createServer();
 
-// Export the serverless handler
-export const handler = serverless(app, {
-  basePath: "/api",
-  binary: ["*/*"],
-  provider: "aws",
-});
+// Export the serverless handler for Netlify Functions
+export const handler = serverless(app);
