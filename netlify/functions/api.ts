@@ -11,6 +11,4 @@ try {
 }
 
 // Export the serverless handler for Netlify Functions
-export const handler = serverless(app, {
-  basePath: "/api",
-});
+export const handler = serverless(app);
