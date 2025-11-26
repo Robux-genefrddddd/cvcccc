@@ -5,7 +5,7 @@
 
 
 [functions]
-  external_node_modules = ["express"]
+  external_node_modules = ["express", "cors", "dotenv"]
   node_bundler = "esbuild"
 
 # API redirects - route API calls to the Netlify function
